@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://brqveu5jynmu0"]
+
+[ext_resource type="Script" uid="uid://5uqqwe63h5bc" path="res://scripts/hud.gd" id="1_hud"]
+[ext_resource type="Script" uid="uid://cqmvjmdb4n3li" path="res://scripts/health_hud.gd" id="2_health_hud"]
+
+[node name="Hud" type="CanvasLayer" unique_id=1367055547]
+process_mode = 3
+layer = 10
+script = ExtResource("1_hud")
+
+[node name="Health" type="Control" parent="." unique_id=1736154476]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 32.0
+offset_top = 28.0
+offset_right = 252.0
+offset_bottom = 72.0
+mouse_filter = 2
+script = ExtResource("2_health_hud")
+
+[node name="RoomLabel" type="Label" parent="." unique_id=2090515922]
+offset_left = 32.0
+offset_top = 84.0
+offset_right = 620.0
+offset_bottom = 116.0
+theme_override_colors/font_color = Color(0.9158622, 0.9490196, 0.93433917, 1)
+theme_override_font_sizes/font_size = 22
+text = "1 - The Threshold"
+
+[node name="ControlsLabel" type="Label" parent="." unique_id=1928815136]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -720.0
+offset_top = 30.0
+offset_right = -32.0
+offset_bottom = 58.0
+grow_horizontal = 0
+theme_override_colors/font_color = Color(0.66, 0.7, 0.78, 1)
+theme_override_font_sizes/font_size = 16
+text = "A/D Move  |  Space Jump  |  X/J Attack  |  Shift/C Dash  |  E Interact  |  Esc Pause  |  R Restart"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="HintLabel" type="Label" parent="." unique_id=2024060943]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 32.0
+offset_top = -58.0
+offset_right = -32.0
+offset_bottom = -26.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.66, 0.7, 0.78, 1)
+theme_override_font_sizes/font_size = 18
+text = "Hint"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ToastLabel" type="Label" parent="." unique_id=2109152300]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 32.0
+offset_top = -116.0
+offset_right = -32.0
+offset_bottom = -80.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.9181454, 0.9490196, 0.85882175, 1)
+theme_override_font_sizes/font_size = 24
+text = "Checkpoint saved"
+horizontal_alignment = 1
+vertical_alignment = 1

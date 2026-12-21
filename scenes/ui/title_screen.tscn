@@ -1,0 +1,97 @@
+[gd_scene format=3 uid="uid://cef3nd8p5gl11"]
+
+[ext_resource type="Script" uid="uid://dxwfa636nbb8d" path="res://scripts/title_screen.gd" id="1_title"]
+
+[sub_resource type="FontVariation" id="FontVariation_dqkch"]
+
+[node name="TitleScreen" type="CanvasLayer" unique_id=1089733793]
+process_mode = 3
+layer = 20
+script = ExtResource("1_title")
+
+[node name="Root" type="Control" parent="." unique_id=1238437421]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+
+[node name="Backdrop" type="ColorRect" parent="Root" unique_id=776588572]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.027, 0.035, 0.06, 0.92)
+
+[node name="Center" type="CenterContainer" parent="Root" unique_id=1850822683]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="VBox" type="VBoxContainer" parent="Root/Center" unique_id=1716987151]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="Kicker" type="Label" parent="Root/Center/VBox" unique_id=904719504]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.66, 0.7, 0.78, 1)
+theme_override_font_sizes/font_size = 16
+text = "A 2D ACTION-PLATFORMER TEMPLATE FOR GODOT 4"
+horizontal_alignment = 1
+
+[node name="Title" type="Label" parent="Root/Center/VBox" unique_id=833218052]
+layout_mode = 2
+theme_override_colors/font_color = Color(17.976582, 10.792825, 3.820355, 1)
+theme_override_fonts/font = SubResource("FontVariation_dqkch")
+theme_override_font_sizes/font_size = 82
+text = "VOIDBORN"
+horizontal_alignment = 1
+
+[node name="Subtitle" type="Label" parent="Root/Center/VBox" unique_id=1641149260]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "A hollow kingdom waits below. Two short rooms. One way out."
+horizontal_alignment = 1
+
+[node name="Spacer" type="Control" parent="Root/Center/VBox" unique_id=1777340272]
+custom_minimum_size = Vector2(0, 6)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Controls" type="Label" parent="Root/Center/VBox" unique_id=357073179]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.76, 0.8, 0.87, 1)
+theme_override_font_sizes/font_size = 18
+text = "A / D or Arrow Keys  -  Move
+Space / W / Up  -  Jump (hold for more height)
+Shift / X  -  Dash (once in the air)
+Esc / P  -  Pause          R  -  Restart"
+horizontal_alignment = 1
+
+[node name="Spacer2" type="Control" parent="Root/Center/VBox" unique_id=1506560762]
+custom_minimum_size = Vector2(0, 4)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="StartButton" type="Button" parent="Root/Center/VBox" unique_id=1374455022]
+custom_minimum_size = Vector2(320, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "START"
+
+[node name="Footnote" type="Label" parent="Root/Center/VBox" unique_id=1435495724]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5, 0.54, 0.62, 1)
+theme_override_font_sizes/font_size = 15
+text = "Placeholder art only. Swap in your own tiles, characters, and animations later."
+horizontal_alignment = 1
